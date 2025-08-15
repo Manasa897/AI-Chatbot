@@ -1,0 +1,46 @@
+## Ignore Visual Studio temporary files, build results, and cache
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+*.vsidx
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored if NuGet restore is used
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+# Uncomment if necessary
+#!**/[Pp]ackages/repositories.config
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Others
+*.dbmdl
+*.bak
+*.log
+*.tlog
+*.tmp
+*.cache
+*.pdb

@@ -1,0 +1,44 @@
+{
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5241"
+    },
+    "https": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "LLM_PROVIDER": "openai",
+        "OPENAI_API_KEY": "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",
+        "OPENAI_MODEL": "gpt-4o-mini"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "https://localhost:7139;http://localhost:5241"
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  },
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:25762",
+      "sslPort": 44329
+    }
+  }
+}
